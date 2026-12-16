@@ -37,4 +37,4 @@ sed -i 's/\r$//' ai_stream_index_2026.csv
 wc -l ai_stream_index_2026.csv     # 10001 (header + 10,000 rows)
 ```
 
-Then update the path in the `LOAD DATA LOCAL INPATH` statement in [`../sql/02_dml.hql`](../sql/02_dml.hql).
+Then update the path in the `LOAD DATA LOCAL INPATH` statement in [`../hive/sql/02_dml.hql`](../hive/sql/02_dml.hql). The Spark notebook reads it from `data/` automatically, so place the file there.
